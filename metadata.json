@@ -1,0 +1,6 @@
+{
+  "name": "CYBER NEXUS – Ethical Hacking & Cyber Security Academy",
+  "description": "A comprehensive educational academy covering ethical hacking, computer networking, deep WAN architecture, the A–Z cybersecurity dictionary, interactive network diagrams, security tools, research methodologies, and structured beginner-to-advanced roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
